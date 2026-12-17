@@ -33,6 +33,7 @@ import ContentCalendar from "./pages/ContentCalendar";
 import GreenwichDesignStudio from "./pages/GreenwichDesignStudio";
 import NJCELCPlatformQuestionnaire from "./pages/NJCELCPlatformQuestionnaire";
 import McAryIncQuestionnaire from "./pages/McAryIncQuestionnaire";
+import ClientProjectPreview from "./pages/ClientProjectPreview";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -91,6 +92,7 @@ const App = () => (
             <Route path="/projects/tabithas-home" element={<TabithasHome />} />
             <Route path="/projects/content-calendar" element={<ContentCalendar />} />
             <Route path="/projects/greenwichdesignstudio" element={<GreenwichDesignStudio />} />
+            <Route path="/projects/:slug" element={<ClientProjectPreview />} />
             <Route
               path="/admin" 
               element={

@@ -1,12 +1,14 @@
 import { Sun, Moon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useEffect, useState } from "react";
+import { clientProjects } from "@/data/clientProjects";
 
 const isHiddenPath = (pathname: string) =>
   pathname.startsWith("/portfolio/yahya") ||
   pathname === "/links" ||
   pathname === "/njcelc-platform-questionnaire" ||
-  pathname === "/mcary-operations-discovery";
+  pathname === "/mcary-operations-discovery" ||
+  clientProjects.some(({ slug }) => pathname.replace(/\/+$/, "") === `/projects/${slug}`);
 
 export function ThemeToggle() {
   const [isDark, setIsDark] = useState(false);
