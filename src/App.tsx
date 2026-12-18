@@ -28,7 +28,6 @@ import BwmechReport from "./pages/BwmechReport";
 import BwmechProcess from "./pages/BwmechProcess";
 import Links from "./pages/Links";
 import Logout from "./pages/Logout";
-import TabithasHome from "./pages/TabithasHome";
 import ContentCalendar from "./pages/ContentCalendar";
 import GreenwichDesignStudio from "./pages/GreenwichDesignStudio";
 import NJCELCPlatformQuestionnaire from "./pages/NJCELCPlatformQuestionnaire";
@@ -89,7 +88,6 @@ const App = () => (
             <Route path="/projects/bwmech/process" element={<BwmechProcess />} />
             <Route path="/links" element={<Links />} />
             <Route path="/logout" element={<Logout />} />
-            <Route path="/projects/tabithas-home" element={<TabithasHome />} />
             <Route path="/projects/content-calendar" element={<ContentCalendar />} />
             <Route path="/projects/greenwichdesignstudio" element={<GreenwichDesignStudio />} />
             <Route path="/projects/:slug" element={<ClientProjectPreview />} />

@@ -10,4 +10,9 @@ export const clientProjects: ClientProject[] = [
     title: "Spider Web Tax",
     previewUrl: "https://spiderweb-tax-guidance.lovable.app/",
   },
+  {
+    slug: "tabithas-home",
+    title: "Tabitha's Home",
+    previewUrl: "https://tabithas-home-web.lovable.app/",
+  },
 ];
